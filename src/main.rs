@@ -39,11 +39,11 @@ fn configurator(flag: &str, value: Vec<String>, config: &mut Config) {
 }
 
 fn read_args() -> (Config, String) {
-    let args: Vec<String> = env::args().skip(1).collect();
+    let args: Vec<String> = env::args().skip(2).collect();
 
     let mut config = Config::default();
 
-    let mut index = 1;
+    let mut index = 0;
     while index < args.len() {
         if args[index].starts_with("-") {
             let mut find_index = index + 1;
